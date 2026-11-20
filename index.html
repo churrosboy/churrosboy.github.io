@@ -265,23 +265,25 @@
     </article>
 
     <article class="pub-card">
-      <div class="pub-card__media pub-card__media--empty">
-        <!-- TODO: 데이터/결과 이미지가 생기면 <img> 또는 <video> 로 교체 -->
-        <i class="fas fa-route" aria-hidden="true"></i>
+      <div class="pub-card__media">
+        <img src="images/projects/cocakila.jpg" alt="CoCaKiLa timeline review UI showing a driving clip with keyframe windows and speed, acceleration, and curvature lanes">
       </div>
       <div class="pub-card__body">
         <div class="pub-card__header">
-          <h3 class="pub-card__title">D3D: Driving with 3D Knowledge</h3>
+          <h3 class="pub-card__title">CoCaKiLa: Chain-of-Causation Kinematic Labeler</h3>
           <span class="pub-card__badge">2026</span>
         </div>
         <div class="pub-card__desc">
-          <p>Built a Chain-of-Causation (CoC) dataset for NVIDIA's Alpamayo-R1 driving VLA with SKKAI members, implementing a Gemini-based auto-labeling pipeline on the Physical AI AV dataset by following the paper's procedure. Added an optical-flow auxiliary head with self-supervised photometric and smoothness losses to strengthen semantic reasoning, and wrote LoRA fine-tuning code from the released inference code.</p>
+          <p>Built a pipeline that auto-labels driving video with Chain-of-Causation (CoC) reasoning for VLAs such as NVIDIA's Alpamayo-R1: it detects decision keyframes from ego-motion, generates CoC with a VLM, and checks it against vehicle kinematics with a 27-rule filter and a timeline review UI. LoRA fine-tuning of Qwen3-VL-2B raised decision F1 from 0.11 to 0.63.</p>
         </div>
         <div class="pub-card__tags">
           <span class="pub-card__tag">VLA</span>
-          <span class="pub-card__tag">Alpamayo-R1</span>
+          <span class="pub-card__tag">Chain-of-Causation</span>
           <span class="pub-card__tag">Auto-labeling</span>
           <span class="pub-card__tag">LoRA</span>
+        </div>
+        <div class="pub-card__links">
+          <a href="https://github.com/churrosboy/autolabel" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
         </div>
       </div>
     </article>
