@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Noto+Sans+KR:wght@400..800&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
   <!-- Font Awesome (일반 아이콘) + Academicons (Google Scholar, ORCID 등 학술 아이콘) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
@@ -68,16 +68,16 @@
     <article class="pub-card pub-card--news">
       <div class="pub-card__body">
         <div class="pub-card__header">
-          <h3 class="pub-card__title">Our SKKAI × SOSLAB LiDAR workshop was featured in the <a href="https://ibook.skku.edu/Viewer/TPX5JZQR2Y0K" target="_blank" rel="noopener">SKKU AI-Centered University Newsletter</a> (Oct 2026 issue).</h3>
-          <span class="pub-card__badge">Oct 2026</span>
+          <h3 class="pub-card__title">CoCaKiLa, my auto-labeling system for autonomous driving datasets, won the <a href="https://cse.skku.edu/cse/notice.do?mode=view&amp;articleNo=229836&amp;article.offset=0&amp;articleLimit=10" target="_blank" rel="noopener">Gold Prize</a> among Fall 2026 graduation research projects in the SKKU Department of Software.</h3>
+          <span class="pub-card__badge">Dec 2026</span>
         </div>
       </div>
     </article>
     <article class="pub-card pub-card--news">
       <div class="pub-card__body">
         <div class="pub-card__header">
-          <h3 class="pub-card__title">Greater things are yet to come!</h3>
-          <span class="pub-card__badge">Sep 2026</span>
+          <h3 class="pub-card__title">Our SKKAI × SOSLAB LiDAR workshop was featured in the <a href="https://ibook.skku.edu/Viewer/TPX5JZQR2Y0K" target="_blank" rel="noopener">SKKU AI-Centered University Newsletter</a> (Oct 2026 issue).</h3>
+          <span class="pub-card__badge">Oct 2026</span>
         </div>
       </div>
     </article>
@@ -202,7 +202,7 @@
           <span class="pub-card__badge">2026</span>
         </div>
         <div class="pub-card__desc">
-          <p>Led the SKKAI Mobility Team to build a 1/10-scale autonomous race car for our first IFAC Roboracer 2026 appearance, adapting the ForzaETH racing stack (ROS 2 Humble, Cartographer SLAM) to a custom platform with a SOSLAB GL-5 2D LiDAR and an NVIDIA Jetson Orin Nano. Migrated the perception and overtaking planner from Python to C++ to cut onboard CPU load, and improved head-to-head robustness with overtaking/evasion maneuvers validated in on-vehicle tests.</p>
+          <p>Led the SKKAI Mobility Team to build a 1/10-scale autonomous race car for our first IFAC Roboracer 2026 appearance, adapting the ForzaETH racing stack (ROS 2 Humble, Cartographer SLAM) to a custom platform with a SOSLAB GL-5 2D LiDAR and an NVIDIA Jetson Orin Nano. Ported the perception and overtaking planner from Python to C++ to cut onboard CPU load.</p>
         </div>
         <div class="pub-card__tags">
           <span class="pub-card__tag">ROS 2</span>
@@ -214,6 +214,32 @@
           <a href="https://github.com/churrosboy/SKKUDERIA_SKKAI" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
           <a href="https://churrosboy.github.io/SKKUDERIA_SKKAI_blog/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Blog</a>
           <a href="https://www.instagram.com/reel/DcIZnh8vW6x/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub-card">
+      <div class="pub-card__media">
+        <span class="pub-card__award pub-card__award--gold"><i class="fas fa-medal"></i> Gold Prize</span>
+        <video src="images/projects/cocakila.mp4" poster="images/projects/cocakila-poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="CoCaKiLa timeline review UI: editing and reviewing Chain-of-Causation labels on a driving clip"></video>
+      </div>
+      <div class="pub-card__body">
+        <div class="pub-card__header">
+          <h3 class="pub-card__title">CoCaKiLa: Chain-of-Causation Kinematic Labeler</h3>
+          <span class="pub-card__badge">2026</span>
+        </div>
+        <div class="pub-card__desc">
+          <p>Built a pipeline that auto-labels driving video with Chain-of-Causation (CoC) reasoning for VLAs like NVIDIA's Alpamayo-R1: a VLM writes the labels and a 27-rule filter checks them against vehicle kinematics. LoRA fine-tuning of Qwen3-VL-2B raised decision F1 from 0.11 to 0.63. Gold Prize, SKKU Department of Software graduation research (Dec 2026).</p>
+        </div>
+        <div class="pub-card__tags">
+          <span class="pub-card__tag">VLA</span>
+          <span class="pub-card__tag">Chain-of-Causation</span>
+          <span class="pub-card__tag">Auto-labeling</span>
+          <span class="pub-card__tag">LoRA</span>
+        </div>
+        <div class="pub-card__links">
+          <a href="https://github.com/churrosboy/autolabel" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          <a href="https://cse.skku.edu/cse/notice.do?mode=view&amp;articleNo=229836&amp;article.offset=0&amp;articleLimit=10" target="_blank" rel="noopener"><i class="fas fa-award"></i> Certificate</a>
         </div>
       </div>
     </article>
@@ -260,30 +286,6 @@
           <span class="pub-card__tag">FAST-LIO2</span>
           <span class="pub-card__tag">ROS</span>
           <span class="pub-card__tag">CARLA</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="pub-card">
-      <div class="pub-card__media">
-        <video src="images/projects/cocakila.mp4" poster="images/projects/cocakila-poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="CoCaKiLa timeline review UI: editing and reviewing Chain-of-Causation labels on a driving clip"></video>
-      </div>
-      <div class="pub-card__body">
-        <div class="pub-card__header">
-          <h3 class="pub-card__title">CoCaKiLa: Chain-of-Causation Kinematic Labeler</h3>
-          <span class="pub-card__badge">2026</span>
-        </div>
-        <div class="pub-card__desc">
-          <p>Built a pipeline that auto-labels driving video with Chain-of-Causation (CoC) reasoning for VLAs such as NVIDIA's Alpamayo-R1: it detects decision keyframes from ego-motion, generates CoC with a VLM, and checks it against vehicle kinematics with a 27-rule filter and a timeline review UI. LoRA fine-tuning of Qwen3-VL-2B raised decision F1 from 0.11 to 0.63.</p>
-        </div>
-        <div class="pub-card__tags">
-          <span class="pub-card__tag">VLA</span>
-          <span class="pub-card__tag">Chain-of-Causation</span>
-          <span class="pub-card__tag">Auto-labeling</span>
-          <span class="pub-card__tag">LoRA</span>
-        </div>
-        <div class="pub-card__links">
-          <a href="https://github.com/churrosboy/autolabel" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
         </div>
       </div>
     </article>
